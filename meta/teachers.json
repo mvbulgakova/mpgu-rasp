@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-11-30T12:35:51.860251+00:00",
-  "count": 1092,
+  "count": 1118,
   "teachers": [
     {
       "staff_slug": "bochkareva-alla-gennadevna",
@@ -1022,7 +1022,7 @@
       "abbreviated": "Кравченко А.В.",
       "id": 73,
       "_key": "кравченкоав",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "gazizulin-talgat-galimovich",
@@ -1064,7 +1064,7 @@
       "abbreviated": "Куксова М.А.",
       "id": 76,
       "_key": "куксовама",
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "majorova-elizaveta-vladimirovna",
@@ -1106,7 +1106,7 @@
       "abbreviated": "Мошкин В.Н.",
       "id": 79,
       "_key": "мошкинвн",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "petrov-sergey-viktorovich",
@@ -1134,7 +1134,7 @@
       "abbreviated": "Погодаева М.В.",
       "id": 81,
       "_key": "погодаевамв",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "sidorkin-vladimir-aleksandrovich",
@@ -1176,7 +1176,7 @@
       "abbreviated": "Старцев А.М.",
       "id": 84,
       "_key": "старцевам",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "suvorov-vjacheslav-vladimirovich",
@@ -3668,7 +3668,7 @@
       "abbreviated": "Егупова М.В.",
       "id": 262,
       "_key": "егуповамв",
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "levchenko-irina-vitalevna",
@@ -3724,7 +3724,7 @@
       "abbreviated": "Павлов Д.И.",
       "id": 266,
       "_key": "павловди",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "salahova-alena-antonovna",
@@ -3808,7 +3808,7 @@
       "abbreviated": "Фирстова Н.И.",
       "id": 272,
       "_key": "фирстовани",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "jaremko-natalija-nikolaevna",
@@ -4242,7 +4242,7 @@
       "abbreviated": "Брайчев Г.Г.",
       "id": 303,
       "_key": "брайчевгг",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "morozenkova-marina-sergeevna-2",
@@ -4312,7 +4312,7 @@
       "abbreviated": "Тимофеева И.Л.",
       "id": 308,
       "_key": "тимофееваил",
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "udovenko-larisa-nikolaevna",
@@ -4354,7 +4354,7 @@
       "abbreviated": "Иконникова Т.К.",
       "id": 311,
       "_key": "иконниковатк",
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "buslaev-anton-vladimirovich",
@@ -4382,7 +4382,7 @@
       "abbreviated": "Крупицын Е.С.",
       "id": 313,
       "_key": "крупицынес",
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "sedova-elena-aleksandrovna",
@@ -4396,7 +4396,7 @@
       "abbreviated": "Седова Е.А.",
       "id": 314,
       "_key": "седоваеа",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "smirnova",
@@ -4410,7 +4410,7 @@
       "abbreviated": "Смирнова И.М.",
       "id": 315,
       "_key": "смирноваим",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "subbotina-irina-viktorovna",
@@ -4424,7 +4424,7 @@
       "abbreviated": "Субботина И.В.",
       "id": 316,
       "_key": "субботинаив",
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "changa-maris-evgenevich",
@@ -4480,7 +4480,7 @@
       "abbreviated": "Алфимова А.С.",
       "id": 320,
       "_key": "алфимоваас",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "bobrov-vladimir-andreevich",
@@ -4564,7 +4564,7 @@
       "abbreviated": "Деза Е.И.",
       "id": 326,
       "_key": "дезаеи",
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "zhdanov-sergey-aleksandrovich",
@@ -4592,7 +4592,7 @@
       "abbreviated": "Иванова Н.Ю.",
       "id": 328,
       "_key": "иванованю",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "inisheva-natalya-vladimirovna",
@@ -4690,7 +4690,7 @@
       "abbreviated": "Муратова Д.А.",
       "id": 335,
       "_key": "муратовада",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "ovcharova-polina-sergeevna",
@@ -4746,7 +4746,7 @@
       "abbreviated": "Стесева О.И.",
       "id": 339,
       "_key": "стесеваои",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "tihonov-sergej-olegovich",
@@ -4788,7 +4788,7 @@
       "abbreviated": "Хилюк Е.А.",
       "id": 342,
       "_key": "хилюкеа",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "lyisenkova-olga-vladimirovna",
@@ -4802,7 +4802,7 @@
       "abbreviated": "Шаронова О.В.",
       "id": 343,
       "_key": "шароноваов",
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "shibzukhov-zm",
@@ -12866,7 +12866,7 @@
       "_key": "тимохинаюе",
       "_unknown": true,
       "id": 895,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_авдокушинеф",
@@ -12881,7 +12881,7 @@
       "_key": "авдокушинеф",
       "_unknown": true,
       "id": 896,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_аса",
@@ -12896,7 +12896,7 @@
       "_key": "аса",
       "_unknown": true,
       "id": 897,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_гюс",
@@ -12911,7 +12911,7 @@
       "_key": "гюс",
       "_unknown": true,
       "id": 898,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_elmpgusuг",
@@ -12941,7 +12941,7 @@
       "_key": "юда",
       "_unknown": true,
       "id": 900,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_аса",
@@ -12956,7 +12956,7 @@
       "_key": "аса",
       "_unknown": true,
       "id": 901,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_вас",
@@ -12971,7 +12971,7 @@
       "_key": "вас",
       "_unknown": true,
       "id": 902,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_адельфинскийао",
@@ -12986,7 +12986,7 @@
       "_key": "адельфинскийао",
       "_unknown": true,
       "id": 903,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_заякинаиа",
@@ -13001,7 +13001,7 @@
       "_key": "заякинаиа",
       "_unknown": true,
       "id": 904,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_соа",
@@ -15581,7 +15581,7 @@
       "_key": "петрованг",
       "_unknown": true,
       "id": 1076,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_еринаои",
@@ -15611,7 +15611,7 @@
       "_key": "паршиковат",
       "_unknown": true,
       "id": 1078,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_гроссил",
@@ -15626,7 +15626,7 @@
       "_key": "гроссил",
       "_unknown": true,
       "id": 1079,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_кабановаеа",
@@ -15656,7 +15656,7 @@
       "_key": "савинмэ",
       "_unknown": true,
       "id": 1081,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_преподавателя",
@@ -15671,7 +15671,7 @@
       "_key": "преподавателя",
       "_unknown": true,
       "id": 1082,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_ястребоваеа",
@@ -15731,7 +15731,7 @@
       "_key": "хлызоваив",
       "_unknown": true,
       "id": 1086,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_кузьменкога",
@@ -15746,7 +15746,7 @@
       "_key": "кузьменкога",
       "_unknown": true,
       "id": 1087,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_усачевна",
@@ -15761,7 +15761,7 @@
       "_key": "усачевна",
       "_unknown": true,
       "id": 1088,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_разумовасю",
@@ -15776,7 +15776,7 @@
       "_key": "разумовасю",
       "_unknown": true,
       "id": 1089,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_ба",
@@ -15791,7 +15791,7 @@
       "_key": "ба",
       "_unknown": true,
       "id": 1090,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_алиевнб",
@@ -15806,7 +15806,7 @@
       "_key": "алиевнб",
       "_unknown": true,
       "id": 1091,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_савинмэ",
@@ -15821,6 +15821,396 @@
       "_key": "савинмэ",
       "_unknown": true,
       "id": 1092,
+      "has_schedule": false
+    },
+    {
+      "staff_slug": "_unknown_нас",
+      "full_name": "ст. пр. Ковалева Н.А",
+      "abbreviated": "Н.А с.",
+      "last": "Н.А",
+      "first": "ст.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "нас",
+      "_unknown": true,
+      "id": 1093,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_elmpgusuк",
+      "full_name": "доц. Кузнецова Г.Д., el.mpgu.su",
+      "abbreviated": "el.mpgu.su д.",
+      "last": "el.mpgu.su",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "elmpgusuк",
+      "_unknown": true,
+      "id": 1094,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_elmpgusuи",
+      "full_name": "доц. Инишева Н.В., el.mpgu.su",
+      "abbreviated": "el.mpgu.su д.",
+      "last": "el.mpgu.su",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "elmpgusuи",
+      "_unknown": true,
+      "id": 1095,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_elmpgusuа",
+      "full_name": "ассист. Тихонов С.О., el.mpgu.su",
+      "abbreviated": "el.mpgu.su а.",
+      "last": "el.mpgu.su",
+      "first": "ассист.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "elmpgusuа",
+      "_unknown": true,
+      "id": 1096,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_тсс",
+      "full_name": "ст. пр. Шевченко Т.С",
+      "abbreviated": "Т.С с.",
+      "last": "Т.С",
+      "first": "ст.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "тсс",
+      "_unknown": true,
+      "id": 1097,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_псс",
+      "full_name": "ст. пр. Овчарова П.С",
+      "abbreviated": "П.С с.",
+      "last": "П.С",
+      "first": "ст.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "псс",
+      "_unknown": true,
+      "id": 1098,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_псс",
+      "full_name": "ст. пр. Овчарова П.С.",
+      "abbreviated": "П.С. с.",
+      "last": "П.С.",
+      "first": "ст.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "псс",
+      "_unknown": true,
+      "id": 1099,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_elmpgusuш",
+      "full_name": "доц. Шаронова О.В., el.mpgu.su",
+      "abbreviated": "el.mpgu.su д.",
+      "last": "el.mpgu.su",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "elmpgusuш",
+      "_unknown": true,
+      "id": 1100,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_горбенкоиа",
+      "full_name": "доц. Горбенко И.А",
+      "abbreviated": "И.А д.",
+      "last": "И.А",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "горбенкоиа",
+      "_unknown": true,
+      "id": 1101,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_httpsе",
+      "full_name": "Естественнонаунчая картина мира  проф. В.Н. Князев    (дистанционно) - https:",
+      "abbreviated": "https: Е.",
+      "last": "https:",
+      "first": "Естественнонаунчая",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "httpsе",
+      "_unknown": true,
+      "id": 1102,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_httpsе",
+      "full_name": "Естественнонаунчая картина мира  проф. В.Н. Князев     (дистанционно) - https:",
+      "abbreviated": "https: Е.",
+      "last": "https:",
+      "first": "Естественнонаунчая",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "httpsе",
+      "_unknown": true,
+      "id": 1103,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_оаигумнов",
+      "full_name": "проф. О.А. Игумнов",
+      "abbreviated": "Игумнов п.",
+      "last": "Игумнов",
+      "first": "проф.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "оаигумнов",
+      "_unknown": true,
+      "id": 1104,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_оамакаренко",
+      "full_name": "доц. О.А. Макаренко",
+      "abbreviated": "Макаренко д.",
+      "last": "Макаренко",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "оамакаренко",
+      "_unknown": true,
+      "id": 1105,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_httpsт",
+      "full_name": "Теория менеджмента  доц.И.А. Заякина  (дистанционно) https:",
+      "abbreviated": "https: Т.",
+      "last": "https:",
+      "first": "Теория",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "httpsт",
+      "_unknown": true,
+      "id": 1106,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_аудн",
+      "full_name": "доц. Н.А. Устюжанина     . АУД.(846",
+      "abbreviated": "АУД.(846 д.",
+      "last": "АУД.(846",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "аудн",
+      "_unknown": true,
+      "id": 1107,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_овполикашина",
+      "full_name": "доц. О.В. Поликашина",
+      "abbreviated": "Поликашина д.",
+      "last": "Поликашина",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "овполикашина",
+      "_unknown": true,
+      "id": 1108,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_сл",
+      "full_name": "ст.преп. Л.С. Булатова с",
+      "abbreviated": "с с.",
+      "last": "с",
+      "first": "ст.преп.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "сл",
+      "_unknown": true,
+      "id": 1109,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_лсзаржицкая",
+      "full_name": "доц. Л.С. Заржицкая",
+      "abbreviated": "Заржицкая д.",
+      "last": "Заржицкая",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "лсзаржицкая",
+      "_unknown": true,
+      "id": 1110,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_л",
+      "full_name": "доц. Л.С. Заржицкая          -",
+      "abbreviated": "- д.",
+      "last": "-",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "л",
+      "_unknown": true,
+      "id": 1111,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_се",
+      "full_name": "ст.преп. Е.В. Володько с",
+      "abbreviated": "с с.",
+      "last": "с",
+      "first": "ст.преп.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "се",
+      "_unknown": true,
+      "id": 1112,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_чернышеваов",
+      "full_name": "ст. преп. Чернышева О.В",
+      "abbreviated": "О.В с.",
+      "last": "О.В",
+      "first": "ст.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "чернышеваов",
+      "_unknown": true,
+      "id": 1113,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_чистоваав",
+      "full_name": "доц. Чистова А.В",
+      "abbreviated": "А.В д.",
+      "last": "А.В",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "чистоваав",
+      "_unknown": true,
+      "id": 1114,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_кимтк",
+      "full_name": "проф. Ким Т.К",
+      "abbreviated": "Т.К п.",
+      "last": "Т.К",
+      "first": "проф.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "кимтк",
+      "_unknown": true,
+      "id": 1115,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_уськовкв",
+      "full_name": "доц. Уськов К.В",
+      "abbreviated": "К.В д.",
+      "last": "К.В",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "уськовкв",
+      "_unknown": true,
+      "id": 1116,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_большаковаав",
+      "full_name": "ст. преп. Большакова А.В",
+      "abbreviated": "А.В с.",
+      "last": "А.В",
+      "first": "ст.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "большаковаав",
+      "_unknown": true,
+      "id": 1117,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_загородниковааю",
+      "full_name": "ст. преп. Загородникова А.Ю",
+      "abbreviated": "А.Ю с.",
+      "last": "А.Ю",
+      "first": "ст.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "загородниковааю",
+      "_unknown": true,
+      "id": 1118,
       "has_schedule": true
     }
   ]
