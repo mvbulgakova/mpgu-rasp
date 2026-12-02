@@ -170,7 +170,7 @@
           "time_end": "14:10",
           "subject": "Управление персоналом",
           "type": "practice",
-          "teacher": "доц. М.С. Корнийчук         -",
+          "teacher": "доц. М.С. Корнийчук          -",
           "room": "846",
           "subgroup": null,
           "notes": ""
@@ -192,7 +192,7 @@
           "time_end": "15:50",
           "subject": "Управление персоналом",
           "type": "practice",
-          "teacher": "доц. М.С. Корнийчук         -",
+          "teacher": "доц. М.С. Корнийчук          -",
           "room": "846",
           "subgroup": null,
           "notes": ""
@@ -238,8 +238,8 @@
           "time_end": "12:10",
           "subject": "Основы делового общения",
           "type": "practice",
-          "teacher": "доц. М.С. Корнийчук       -333",
-          "room": null,
+          "teacher": "доц. М.С. Корнийчук        -",
+          "room": "333",
           "subgroup": null,
           "notes": ""
         },
@@ -689,7 +689,7 @@
           "time_end": "14:10",
           "subject": "Управление персоналом",
           "type": "practice",
-          "teacher": "доц. М.С. Корнийчук         -",
+          "teacher": "доц. М.С. Корнийчук          -",
           "room": "846",
           "subgroup": null,
           "notes": ""
@@ -711,7 +711,7 @@
           "time_end": "15:50",
           "subject": "Управление персоналом",
           "type": "practice",
-          "teacher": "доц. М.С. Корнийчук         -",
+          "teacher": "доц. М.С. Корнийчук          -",
           "room": "846",
           "subgroup": null,
           "notes": ""
@@ -757,8 +757,8 @@
           "time_end": "12:10",
           "subject": "Основы делового общения",
           "type": "practice",
-          "teacher": "доц. М.С. Корнийчук       -333",
-          "room": null,
+          "teacher": "доц. М.С. Корнийчук        -",
+          "room": "333",
           "subgroup": null,
           "notes": ""
         },
