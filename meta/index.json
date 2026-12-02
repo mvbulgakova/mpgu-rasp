@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:19:41.142120+00:00",
+  "generated_at": "2026-12-02T14:20:16.830800+00:00",
   "academic_year": "2026-2027",
   "institutes": [
     {
@@ -31,7 +31,7 @@
       "campus": "ИМиИ",
       "campus_address": "ул. Краснопрудная, 14",
       "groups_count": 5,
-      "updated_at": "2026-11-03T22:12:10.998499+00:00",
+      "updated_at": "2026-12-02T14:20:16.823933+00:00",
       "status": "ok",
       "parser_used": "pdfplumber"
     },
