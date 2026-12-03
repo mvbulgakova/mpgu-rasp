@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-11-30T12:35:51.860251+00:00",
-  "count": 1118,
+  "count": 1124,
   "teachers": [
     {
       "staff_slug": "bochkareva-alla-gennadevna",
@@ -15266,7 +15266,7 @@
       "_key": "дистанционнои",
       "_unknown": true,
       "id": 1055,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_лхзарипова",
@@ -15281,7 +15281,7 @@
       "_key": "лхзарипова",
       "_unknown": true,
       "id": 1056,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_м",
@@ -15311,7 +15311,7 @@
       "_key": "дистанционном",
       "_unknown": true,
       "id": 1058,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_са",
@@ -15341,7 +15341,7 @@
       "_key": "мскорнийчук",
       "_unknown": true,
       "id": 1060,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_фвшаройко",
@@ -15356,7 +15356,7 @@
       "_key": "фвшаройко",
       "_unknown": true,
       "id": 1061,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_сашеркунов",
@@ -15371,7 +15371,7 @@
       "_key": "сашеркунов",
       "_unknown": true,
       "id": 1062,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_м",
@@ -15401,7 +15401,7 @@
       "_key": "дистанционнои",
       "_unknown": true,
       "id": 1064,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_наустюжанина",
@@ -15461,7 +15461,7 @@
       "_key": "чери",
       "_unknown": true,
       "id": 1068,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_дистанционном",
@@ -15476,7 +15476,7 @@
       "_key": "дистанционном",
       "_unknown": true,
       "id": 1069,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_дистанционнос",
@@ -15491,7 +15491,7 @@
       "_key": "дистанционнос",
       "_unknown": true,
       "id": 1070,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_фвшаройко",
@@ -15506,7 +15506,7 @@
       "_key": "ф",
       "_unknown": true,
       "id": 1071,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_випопов",
@@ -15521,7 +15521,7 @@
       "_key": "випопов",
       "_unknown": true,
       "id": 1072,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_м",
@@ -15551,7 +15551,7 @@
       "_key": "дистанционном",
       "_unknown": true,
       "id": 1074,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_м",
@@ -15971,7 +15971,7 @@
       "_key": "httpsе",
       "_unknown": true,
       "id": 1102,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_httpsе",
@@ -15986,7 +15986,7 @@
       "_key": "httpsе",
       "_unknown": true,
       "id": 1103,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_оаигумнов",
@@ -16061,7 +16061,7 @@
       "_key": "овполикашина",
       "_unknown": true,
       "id": 1108,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_сл",
@@ -16076,7 +16076,7 @@
       "_key": "сл",
       "_unknown": true,
       "id": 1109,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_лсзаржицкая",
@@ -16091,7 +16091,7 @@
       "_key": "лсзаржицкая",
       "_unknown": true,
       "id": 1110,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_л",
@@ -16106,7 +16106,7 @@
       "_key": "л",
       "_unknown": true,
       "id": 1111,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_се",
@@ -16121,7 +16121,7 @@
       "_key": "се",
       "_unknown": true,
       "id": 1112,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_чернышеваов",
@@ -16211,6 +16211,96 @@
       "_key": "загородниковааю",
       "_unknown": true,
       "id": 1118,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_ивалексеенко",
+      "full_name": "ст.преп. И.В. Алексеенко",
+      "abbreviated": "Алексеенко с.",
+      "last": "Алексеенко",
+      "first": "ст.преп.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "ивалексеенко",
+      "_unknown": true,
+      "id": 1119,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_зачети",
+      "full_name": "ст.преп. И.В. Алексеенко        .  -зачет",
+      "abbreviated": "-зачет с.",
+      "last": "-зачет",
+      "first": "ст.преп.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "зачети",
+      "_unknown": true,
+      "id": 1120,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_хзксенофонтова",
+      "full_name": "доц. Х.З. Ксенофонтова",
+      "abbreviated": "Ксенофонтова д.",
+      "last": "Ксенофонтова",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "хзксенофонтова",
+      "_unknown": true,
+      "id": 1121,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_аудх",
+      "full_name": "доц. Х.З. Ксенофонтова       ауд.; .ауд",
+      "abbreviated": ".ауд д.",
+      "last": ".ауд",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "аудх",
+      "_unknown": true,
+      "id": 1122,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_ингрифцова",
+      "full_name": "проф. И.Н. Грифцова",
+      "abbreviated": "Грифцова п.",
+      "last": "Грифцова",
+      "first": "проф.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "ингрифцова",
+      "_unknown": true,
+      "id": 1123,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_httpsв",
+      "full_name": "Возрастная психология и основы педагогики  проф. Е.В. Савенкова          -дистанционно https:",
+      "abbreviated": "https: В.",
+      "last": "https:",
+      "first": "Возрастная",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "httpsв",
+      "_unknown": true,
+      "id": 1124,
       "has_schedule": true
     }
   ]
