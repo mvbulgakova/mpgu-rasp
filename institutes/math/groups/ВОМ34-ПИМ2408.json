@@ -146,9 +146,9 @@
           "notes": ""
         },
         {
-          "slot": 2,
-          "time_start": "10:40",
-          "time_end": "12:10",
+          "slot": 1,
+          "time_start": "09:00",
+          "time_end": "10:30",
           "subject": "Теория вероятностей и математическая статистика",
           "type": "practice",
           "teacher": "доц. Инишева Н.В",
@@ -157,9 +157,9 @@
           "notes": ""
         },
         {
-          "slot": 2,
-          "time_start": "10:40",
-          "time_end": "12:10",
+          "slot": 1,
+          "time_start": "09:00",
+          "time_end": "10:30",
           "subject": "Элементарная математика",
           "type": "practice",
           "teacher": "доц. Субботина И.В",
@@ -219,9 +219,9 @@
           "time_end": "17:30",
           "subject": "Архитектура компьютера",
           "type": "lab",
-          "teacher": null,
-          "room": null,
-          "subgroup": null,
+          "teacher": "ст. пр. Овчарова П.С.",
+          "room": "211",
+          "subgroup": 2,
           "notes": ""
         }
       ],
@@ -367,9 +367,9 @@
           "notes": ""
         },
         {
-          "slot": 2,
-          "time_start": "10:40",
-          "time_end": "12:10",
+          "slot": 1,
+          "time_start": "09:00",
+          "time_end": "10:30",
           "subject": "Теория вероятностей и математическая статистика",
           "type": "practice",
           "teacher": "доц. Инишева Н.В",
@@ -378,9 +378,9 @@
           "notes": ""
         },
         {
-          "slot": 2,
-          "time_start": "10:40",
-          "time_end": "12:10",
+          "slot": 1,
+          "time_start": "09:00",
+          "time_end": "10:30",
           "subject": "Элементарная математика",
           "type": "practice",
           "teacher": "доц. Субботина И.В",
@@ -440,9 +440,9 @@
           "time_end": "17:30",
           "subject": "Архитектура компьютера",
           "type": "lab",
-          "teacher": null,
-          "room": null,
-          "subgroup": null,
+          "teacher": "ст. пр. Овчарова П.С.",
+          "room": "211",
+          "subgroup": 2,
           "notes": ""
         }
       ],
