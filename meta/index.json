@@ -8,8 +8,8 @@
       "short_name": "ИФКСиЗ",
       "campus": "КГФ",
       "campus_address": "пр-т Вернадского, 88",
-      "groups_count": 1,
-      "updated_at": "2026-12-02T14:18:01.247973+00:00",
+      "groups_count": 4,
+      "updated_at": "2026-12-04T23:38:43.759195+00:00",
       "status": "ok",
       "parser_used": "gsheets"
     },
