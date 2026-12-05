@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-11-30T12:35:51.860251+00:00",
-  "count": 1124,
+  "count": 1132,
   "teachers": [
     {
       "staff_slug": "bochkareva-alla-gennadevna",
@@ -5950,7 +5950,7 @@
       "abbreviated": "Калита М.Е.",
       "id": 425,
       "_key": "калитаме",
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "polyakova-lidiya-olegovna",
@@ -15581,7 +15581,7 @@
       "_key": "петрованг",
       "_unknown": true,
       "id": 1076,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_еринаои",
@@ -15626,7 +15626,7 @@
       "_key": "гроссил",
       "_unknown": true,
       "id": 1079,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_кабановаеа",
@@ -15671,7 +15671,7 @@
       "_key": "преподавателя",
       "_unknown": true,
       "id": 1082,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_ястребоваеа",
@@ -15761,7 +15761,7 @@
       "_key": "усачевна",
       "_unknown": true,
       "id": 1088,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_разумовасю",
@@ -16106,7 +16106,7 @@
       "_key": "л",
       "_unknown": true,
       "id": 1111,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_се",
@@ -16301,6 +16301,126 @@
       "_key": "httpsв",
       "_unknown": true,
       "id": 1124,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_сзч",
+      "full_name": "ст. преп. Чернышева О.В., с/з",
+      "abbreviated": "с/з с.",
+      "last": "с/з",
+      "first": "ст.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "сзч",
+      "_unknown": true,
+      "id": 1125,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_ч",
+      "full_name": "ст. преп. Чернышева О.В.,с/з  №3",
+      "abbreviated": "№3 с.",
+      "last": "№3",
+      "first": "ст.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "ч",
+      "_unknown": true,
+      "id": 1126,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_ч",
+      "full_name": "ст. преп. Чернышева О.В., с/з  №3",
+      "abbreviated": "№3 с.",
+      "last": "№3",
+      "first": "ст.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "ч",
+      "_unknown": true,
+      "id": 1127,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_залд",
+      "full_name": "ст. преп. Дворянова С.А., гимнастический зал",
+      "abbreviated": "зал с.",
+      "last": "зал",
+      "first": "ст.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "залд",
+      "_unknown": true,
+      "id": 1128,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_проф",
+      "full_name": "ПРОФ",
+      "abbreviated": "ПРОФ",
+      "last": "ПРОФ",
+      "first": "",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "проф",
+      "_unknown": true,
+      "id": 1129,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_игнатоваов",
+      "full_name": "ст. преп. Игнатова О.В",
+      "abbreviated": "О.В с.",
+      "last": "О.В",
+      "first": "ст.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "игнатоваов",
+      "_unknown": true,
+      "id": 1130,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_шарайна",
+      "full_name": "проф. Шарай Н.А",
+      "abbreviated": "Н.А п.",
+      "last": "Н.А",
+      "first": "проф.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "шарайна",
+      "_unknown": true,
+      "id": 1131,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_сзс",
+      "full_name": "доц. Столяр Л.М., с/з",
+      "abbreviated": "с/з д.",
+      "last": "с/з",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "сзс",
+      "_unknown": true,
+      "id": 1132,
       "has_schedule": true
     }
   ]
