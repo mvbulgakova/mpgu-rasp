@@ -216,7 +216,7 @@
           "time_end": "12:10",
           "subject": "Социология рекламы",
           "type": "lecture",
-          "teacher": "доц. Х.З. Ксенофонтова",
+          "teacher": "доц. Х.З. Ксенофонтова           АУД.",
           "room": "804",
           "subgroup": null,
           "notes": ""
@@ -238,6 +238,17 @@
           "time_end": "14:10",
           "subject": "Социология рекламы",
           "type": "practice",
+          "teacher": "доц. Х.З. Ксенофонтова           АУД.",
+          "room": "804",
+          "subgroup": null,
+          "notes": ""
+        },
+        {
+          "slot": 3,
+          "time_start": "12:40",
+          "time_end": "14:10",
+          "subject": "Социология рекламы",
+          "type": "practice",
           "teacher": "доц. Х.З. Ксенофонтова",
           "room": "804",
           "subgroup": null,
@@ -249,7 +260,7 @@
           "time_end": "15:50",
           "subject": "Дисциплина по выбору: Маркетинг в сфере образовательных услуг",
           "type": "practice",
-          "teacher": "доц. Д.В. Иванова",
+          "teacher": "доц. Д.В. Иванова         АУД.",
           "room": "804",
           "subgroup": null,
           "notes": ""
@@ -261,6 +272,17 @@
           "subject": "Дисциплина по выбору: Маркетинг в сфере образовательных услуг",
           "type": "lecture",
           "teacher": "доц. Д.В. Иванова",
+          "room": "804",
+          "subgroup": null,
+          "notes": ""
+        },
+        {
+          "slot": 5,
+          "time_start": "16:00",
+          "time_end": "17:30",
+          "subject": "Дисциплина по выбору: Маркетинг в сфере образовательных услуг",
+          "type": "practice",
+          "teacher": "доц. Д.В. Иванова         АУД.",
           "room": "804",
           "subgroup": null,
           "notes": ""
@@ -581,7 +603,7 @@
           "time_end": "12:10",
           "subject": "Социология рекламы",
           "type": "lecture",
-          "teacher": "доц. Х.З. Ксенофонтова",
+          "teacher": "доц. Х.З. Ксенофонтова           АУД.",
           "room": "804",
           "subgroup": null,
           "notes": ""
@@ -603,6 +625,17 @@
           "time_end": "14:10",
           "subject": "Социология рекламы",
           "type": "practice",
+          "teacher": "доц. Х.З. Ксенофонтова           АУД.",
+          "room": "804",
+          "subgroup": null,
+          "notes": ""
+        },
+        {
+          "slot": 3,
+          "time_start": "12:40",
+          "time_end": "14:10",
+          "subject": "Социология рекламы",
+          "type": "practice",
           "teacher": "доц. Х.З. Ксенофонтова",
           "room": "804",
           "subgroup": null,
@@ -614,7 +647,7 @@
           "time_end": "15:50",
           "subject": "Дисциплина по выбору: Маркетинг в сфере образовательных услуг",
           "type": "practice",
-          "teacher": "доц. Д.В. Иванова",
+          "teacher": "доц. Д.В. Иванова         АУД.",
           "room": "804",
           "subgroup": null,
           "notes": ""
@@ -626,6 +659,17 @@
           "subject": "Дисциплина по выбору: Маркетинг в сфере образовательных услуг",
           "type": "lecture",
           "teacher": "доц. Д.В. Иванова",
+          "room": "804",
+          "subgroup": null,
+          "notes": ""
+        },
+        {
+          "slot": 5,
+          "time_start": "16:00",
+          "time_end": "17:30",
+          "subject": "Дисциплина по выбору: Маркетинг в сфере образовательных услуг",
+          "type": "practice",
+          "teacher": "доц. Д.В. Иванова         АУД.",
           "room": "804",
           "subgroup": null,
           "notes": ""
