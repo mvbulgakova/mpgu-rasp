@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-11-30T12:35:51.860251+00:00",
-  "count": 1132,
+  "count": 1140,
   "teachers": [
     {
       "staff_slug": "bochkareva-alla-gennadevna",
@@ -15266,7 +15266,7 @@
       "_key": "дистанционнои",
       "_unknown": true,
       "id": 1055,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_лхзарипова",
@@ -15281,7 +15281,7 @@
       "_key": "лхзарипова",
       "_unknown": true,
       "id": 1056,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_м",
@@ -15311,7 +15311,7 @@
       "_key": "дистанционном",
       "_unknown": true,
       "id": 1058,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_са",
@@ -15341,7 +15341,7 @@
       "_key": "мскорнийчук",
       "_unknown": true,
       "id": 1060,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_фвшаройко",
@@ -15356,7 +15356,7 @@
       "_key": "фвшаройко",
       "_unknown": true,
       "id": 1061,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_сашеркунов",
@@ -15371,7 +15371,7 @@
       "_key": "сашеркунов",
       "_unknown": true,
       "id": 1062,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_м",
@@ -15401,7 +15401,7 @@
       "_key": "дистанционнои",
       "_unknown": true,
       "id": 1064,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_наустюжанина",
@@ -15461,7 +15461,7 @@
       "_key": "чери",
       "_unknown": true,
       "id": 1068,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_дистанционном",
@@ -15476,7 +15476,7 @@
       "_key": "дистанционном",
       "_unknown": true,
       "id": 1069,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_дистанционнос",
@@ -15491,7 +15491,7 @@
       "_key": "дистанционнос",
       "_unknown": true,
       "id": 1070,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_фвшаройко",
@@ -15506,7 +15506,7 @@
       "_key": "ф",
       "_unknown": true,
       "id": 1071,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_випопов",
@@ -15521,7 +15521,7 @@
       "_key": "випопов",
       "_unknown": true,
       "id": 1072,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_м",
@@ -15551,7 +15551,7 @@
       "_key": "дистанционном",
       "_unknown": true,
       "id": 1074,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_м",
@@ -16121,7 +16121,7 @@
       "_key": "се",
       "_unknown": true,
       "id": 1112,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_чернышеваов",
@@ -16286,7 +16286,7 @@
       "_key": "ингрифцова",
       "_unknown": true,
       "id": 1123,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_httpsв",
@@ -16301,7 +16301,7 @@
       "_key": "httpsв",
       "_unknown": true,
       "id": 1124,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_сзч",
@@ -16421,6 +16421,126 @@
       "_key": "сзс",
       "_unknown": true,
       "id": 1132,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_аудв",
+      "full_name": "проф. В.В. Дёмина  АУД",
+      "abbreviated": "АУД п.",
+      "last": "АУД",
+      "first": "проф.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "аудв",
+      "_unknown": true,
+      "id": 1133,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_аудв",
+      "full_name": "проф. В.В. Дёмина   АУД",
+      "abbreviated": "АУД п.",
+      "last": "АУД",
+      "first": "проф.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "аудв",
+      "_unknown": true,
+      "id": 1134,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_аудд",
+      "full_name": "доц. Д.В. Иванова         АУД.",
+      "abbreviated": "АУД. д.",
+      "last": "АУД.",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "аудд",
+      "_unknown": true,
+      "id": 1135,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_ауда",
+      "full_name": "доц. А.Ю. Орлова          АУД",
+      "abbreviated": "АУД д.",
+      "last": "АУД",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "ауда",
+      "_unknown": true,
+      "id": 1136,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_ауда",
+      "full_name": "доц. А.Ю. Орлова          АУД.",
+      "abbreviated": "АУД. д.",
+      "last": "АУД.",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "ауда",
+      "_unknown": true,
+      "id": 1137,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_ивкалмыкова",
+      "full_name": "доц. И.В. Калмыкова",
+      "abbreviated": "Калмыкова д.",
+      "last": "Калмыкова",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "ивкалмыкова",
+      "_unknown": true,
+      "id": 1138,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_нал",
+      "full_name": "доц. Л.Г. Роман       -перенесено на",
+      "abbreviated": "на д.",
+      "last": "на",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "нал",
+      "_unknown": true,
+      "id": 1139,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_нал",
+      "full_name": "доц. Л.Г. Роман      -перенесено на",
+      "abbreviated": "на д.",
+      "last": "на",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "нал",
+      "_unknown": true,
+      "id": 1140,
       "has_schedule": true
     }
   ]
