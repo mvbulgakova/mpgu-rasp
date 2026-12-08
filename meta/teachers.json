@@ -15882,7 +15882,7 @@
       "_key": "д",
       "_unknown": true,
       "id": 1096,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_доциазаякина",
@@ -15897,7 +15897,7 @@
       "_key": "д",
       "_unknown": true,
       "id": 1097,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_доциазаякина",
@@ -15912,7 +15912,7 @@
       "_key": "д",
       "_unknown": true,
       "id": 1098,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_аудв",
