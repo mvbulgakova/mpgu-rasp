@@ -3,18 +3,18 @@
   "institute_name": "Институт изящных искусств",
   "short_name": "ИИИ",
   "academic_year": "2026-2027",
-  "updated_at": "2026-11-06T12:43:37.610202+00:00",
-  "parser_used": "claude",
+  "updated_at": "2026-12-09T02:16:58.320509+00:00",
+  "parser_used": "pdfplumber",
   "version": 1,
   "groups": [
     {
-      "name": "ЗОР34-ИХО2602",
-      "file": "ЗОР34-ИХО2602",
+      "name": "ВОР34-ЖИВ2601",
+      "file": "ВОР34-ЖИВ2601",
       "year": null,
       "form": "full_time",
       "degree": "bachelor",
-      "direction": null,
-      "profile": null
+      "direction": "44.03.01 Педагогическое образование",
+      "profile": "Живопись"
     }
   ]
 }
