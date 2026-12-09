@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:40:54.502426+00:00",
+  "generated_at": "2026-12-09T18:41:38.189799+00:00",
   "academic_year": "2026-2027",
   "institutes": [
     {
@@ -74,8 +74,8 @@
       "short_name": "ИСГО",
       "campus": "КГФ",
       "campus_address": "пр-т Вернадского, 88",
-      "groups_count": 1,
-      "updated_at": "2026-12-09T02:17:18.142725+00:00",
+      "groups_count": 9,
+      "updated_at": "2026-12-09T18:41:38.177953+00:00",
       "status": "ok",
       "parser_used": "gsheets"
     },
