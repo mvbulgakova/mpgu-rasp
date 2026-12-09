@@ -246,6 +246,17 @@
           "notes": "ПЗ"
         },
         {
+          "slot": 3,
+          "time_start": "12:40",
+          "time_end": "14:10",
+          "subject": "Комплексная безопасность образовательной организации",
+          "type": "lecture",
+          "teacher": "проф. Газизулин Т.Г",
+          "room": "101",
+          "subgroup": null,
+          "notes": "ПЗ"
+        },
+        {
           "slot": 4,
           "time_start": "14:20",
           "time_end": "15:50",
@@ -253,6 +264,28 @@
           "type": "lecture",
           "teacher": "проф. Гросс И.Л",
           "room": "215",
+          "subgroup": null,
+          "notes": "ПЗ"
+        },
+        {
+          "slot": 4,
+          "time_start": "14:20",
+          "time_end": "15:50",
+          "subject": "Комплексная безопасность образовательной организации",
+          "type": "lecture",
+          "teacher": "проф. Газизулин Т.Г",
+          "room": "101",
+          "subgroup": null,
+          "notes": "ПЗ"
+        },
+        {
+          "slot": 5,
+          "time_start": "16:00",
+          "time_end": "17:30",
+          "subject": "Комплексная безопасность образовательной организации",
+          "type": "lecture",
+          "teacher": "проф. Газизулин Т.Г",
+          "room": "101",
           "subgroup": null,
           "notes": "ПЗ"
         },
@@ -633,6 +666,17 @@
           "notes": "ПЗ"
         },
         {
+          "slot": 3,
+          "time_start": "12:40",
+          "time_end": "14:10",
+          "subject": "Комплексная безопасность образовательной организации",
+          "type": "lecture",
+          "teacher": "проф. Газизулин Т.Г",
+          "room": "101",
+          "subgroup": null,
+          "notes": "ПЗ"
+        },
+        {
           "slot": 4,
           "time_start": "14:20",
           "time_end": "15:50",
@@ -640,6 +684,28 @@
           "type": "lecture",
           "teacher": "проф. Гросс И.Л",
           "room": "215",
+          "subgroup": null,
+          "notes": "ПЗ"
+        },
+        {
+          "slot": 4,
+          "time_start": "14:20",
+          "time_end": "15:50",
+          "subject": "Комплексная безопасность образовательной организации",
+          "type": "lecture",
+          "teacher": "проф. Газизулин Т.Г",
+          "room": "101",
+          "subgroup": null,
+          "notes": "ПЗ"
+        },
+        {
+          "slot": 5,
+          "time_start": "16:00",
+          "time_end": "17:30",
+          "subject": "Комплексная безопасность образовательной организации",
+          "type": "lecture",
+          "teacher": "проф. Газизулин Т.Г",
+          "room": "101",
           "subgroup": null,
           "notes": "ПЗ"
         },
