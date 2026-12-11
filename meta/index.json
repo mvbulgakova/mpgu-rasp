@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:41:09.690405+00:00",
+  "generated_at": "2026-12-11T21:41:24.224342+00:00",
   "academic_year": "2026-2027",
   "institutes": [
     {
@@ -8,8 +8,8 @@
       "short_name": "ИФКСиЗ",
       "campus": "КГФ",
       "campus_address": "пр-т Вернадского, 88",
-      "groups_count": 3,
-      "updated_at": "2026-12-09T02:16:42.180719+00:00",
+      "groups_count": 2,
+      "updated_at": "2026-12-11T21:41:24.210396+00:00",
       "status": "ok",
       "parser_used": "gsheets"
     },
