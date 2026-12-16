@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-14T18:09:47.126781+00:00",
-  "count": 1126,
+  "count": 1128,
   "teachers": [
     {
       "staff_slug": "bochkareva-alla-gennadevna",
@@ -1036,7 +1036,7 @@
       "abbreviated": "Газизулин Т.Г.",
       "id": 74,
       "_key": "газизулинтг",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "zaripova-lilija-hanifovna",
@@ -1064,7 +1064,7 @@
       "abbreviated": "Куксова М.А.",
       "id": 76,
       "_key": "куксовама",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "majorova-elizaveta-vladimirovna",
@@ -1134,7 +1134,7 @@
       "abbreviated": "Погодаева М.В.",
       "id": 81,
       "_key": "погодаевамв",
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "sidorkin-vladimir-aleksandrovich",
@@ -5950,7 +5950,7 @@
       "abbreviated": "Калита М.Е.",
       "id": 425,
       "_key": "калитаме",
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "polyakova-lidiya-olegovna",
@@ -15612,7 +15612,7 @@
       "_key": "д",
       "_unknown": true,
       "id": 1078,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_доциазаякина",
@@ -15627,7 +15627,7 @@
       "_key": "д",
       "_unknown": true,
       "id": 1079,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_доциазаякина",
@@ -15642,7 +15642,7 @@
       "_key": "д",
       "_unknown": true,
       "id": 1080,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_аудв",
@@ -15717,7 +15717,7 @@
       "_key": "овполикашина",
       "_unknown": true,
       "id": 1085,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_аяминин",
@@ -15732,7 +15732,7 @@
       "_key": "аяминин",
       "_unknown": true,
       "id": 1086,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_сл",
@@ -15747,7 +15747,7 @@
       "_key": "сл",
       "_unknown": true,
       "id": 1087,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_лсзаржицкая",
@@ -15762,7 +15762,7 @@
       "_key": "лсзаржицкая",
       "_unknown": true,
       "id": 1088,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_дистанционнон",
@@ -15777,7 +15777,7 @@
       "_key": "дистанционнон",
       "_unknown": true,
       "id": 1089,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_нвголовко",
@@ -15822,7 +15822,7 @@
       "_key": "а",
       "_unknown": true,
       "id": 1092,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_лхзарипова",
@@ -15837,7 +15837,7 @@
       "_key": "лхзарипова",
       "_unknown": true,
       "id": 1093,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_адкалмыкова",
@@ -15852,7 +15852,7 @@
       "_key": "адкалмыкова",
       "_unknown": true,
       "id": 1094,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_вюсоловьёв",
@@ -15867,7 +15867,7 @@
       "_key": "вюсоловьёв",
       "_unknown": true,
       "id": 1095,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_ескувшинов",
@@ -15882,7 +15882,7 @@
       "_key": "ескувшинов",
       "_unknown": true,
       "id": 1096,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_дистанционноа",
@@ -15897,7 +15897,7 @@
       "_key": "дистанционноа",
       "_unknown": true,
       "id": 1097,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_са",
@@ -15957,7 +15957,7 @@
       "_key": "кабановаеа",
       "_unknown": true,
       "id": 1101,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_чистоваав",
@@ -15972,7 +15972,7 @@
       "_key": "чистоваав",
       "_unknown": true,
       "id": 1102,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_чернышеваов",
@@ -16017,7 +16017,7 @@
       "_key": "миняжевтр",
       "_unknown": true,
       "id": 1105,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_маниеваса",
@@ -16032,7 +16032,7 @@
       "_key": "маниеваса",
       "_unknown": true,
       "id": 1106,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_кешишеваг",
@@ -16047,7 +16047,7 @@
       "_key": "кешишеваг",
       "_unknown": true,
       "id": 1107,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_подковкаев",
@@ -16062,7 +16062,7 @@
       "_key": "подковкаев",
       "_unknown": true,
       "id": 1108,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_преподавателя",
@@ -16077,7 +16077,7 @@
       "_key": "преподавателя",
       "_unknown": true,
       "id": 1109,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_терентьеваев",
@@ -16092,7 +16092,7 @@
       "_key": "терентьеваев",
       "_unknown": true,
       "id": 1110,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_дворяноваса",
@@ -16107,7 +16107,7 @@
       "_key": "дворяноваса",
       "_unknown": true,
       "id": 1111,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_глазковаас",
@@ -16122,7 +16122,7 @@
       "_key": "глазковаас",
       "_unknown": true,
       "id": 1112,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_еринаои",
@@ -16152,7 +16152,7 @@
       "_key": "шонусдх",
       "_unknown": true,
       "id": 1114,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_кимтк",
@@ -16182,7 +16182,7 @@
       "_key": "тепловаеф",
       "_unknown": true,
       "id": 1116,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_большаковаав",
@@ -16197,7 +16197,7 @@
       "_key": "большаковаав",
       "_unknown": true,
       "id": 1117,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_загородниковааю",
@@ -16212,7 +16212,7 @@
       "_key": "загородниковааю",
       "_unknown": true,
       "id": 1118,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_столярлм",
@@ -16227,7 +16227,7 @@
       "_key": "столярлм",
       "_unknown": true,
       "id": 1119,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_ястребоваеа",
@@ -16272,7 +16272,7 @@
       "_key": "проф",
       "_unknown": true,
       "id": 1122,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_ананьинмс",
@@ -16302,7 +16302,7 @@
       "_key": "дистанто",
       "_unknown": true,
       "id": 1124,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_сзс",
@@ -16317,7 +16317,7 @@
       "_key": "сзс",
       "_unknown": true,
       "id": 1125,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_усачевна",
@@ -16332,6 +16332,36 @@
       "_key": "усачевна",
       "_unknown": true,
       "id": 1126,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_усачевна",
+      "full_name": "доц. Усачев Н.А.",
+      "abbreviated": "Н.А. д.",
+      "last": "Н.А.",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "у",
+      "_unknown": true,
+      "id": 1127,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_шарайна",
+      "full_name": "проф. Шарай Н.А",
+      "abbreviated": "Н.А п.",
+      "last": "Н.А",
+      "first": "проф.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "шарайна",
+      "_unknown": true,
+      "id": 1128,
       "has_schedule": true
     }
   ]
