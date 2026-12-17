@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-14T18:09:47.126781+00:00",
-  "count": 1140,
+  "count": 1145,
   "teachers": [
     {
       "staff_slug": "bochkareva-alla-gennadevna",
@@ -15717,7 +15717,7 @@
       "_key": "овполикашина",
       "_unknown": true,
       "id": 1085,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_аяминин",
@@ -15732,7 +15732,7 @@
       "_key": "аяминин",
       "_unknown": true,
       "id": 1086,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_сл",
@@ -15747,7 +15747,7 @@
       "_key": "сл",
       "_unknown": true,
       "id": 1087,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_лсзаржицкая",
@@ -15762,7 +15762,7 @@
       "_key": "лсзаржицкая",
       "_unknown": true,
       "id": 1088,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_дистанционнон",
@@ -15777,7 +15777,7 @@
       "_key": "дистанционнон",
       "_unknown": true,
       "id": 1089,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_нвголовко",
@@ -15852,7 +15852,7 @@
       "_key": "адкалмыкова",
       "_unknown": true,
       "id": 1094,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_вюсоловьёв",
@@ -15867,7 +15867,7 @@
       "_key": "вюсоловьёв",
       "_unknown": true,
       "id": 1095,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_ескувшинов",
@@ -15882,7 +15882,7 @@
       "_key": "ескувшинов",
       "_unknown": true,
       "id": 1096,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_дистанционноа",
@@ -15897,7 +15897,7 @@
       "_key": "дистанционноа",
       "_unknown": true,
       "id": 1097,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_са",
@@ -15942,7 +15942,7 @@
       "_key": "л",
       "_unknown": true,
       "id": 1100,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_кабановаеа",
@@ -16377,7 +16377,7 @@
       "_key": "фвшаройко",
       "_unknown": true,
       "id": 1129,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_чери",
@@ -16392,7 +16392,7 @@
       "_key": "чери",
       "_unknown": true,
       "id": 1130,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_фвшаройко",
@@ -16407,7 +16407,7 @@
       "_key": "ф",
       "_unknown": true,
       "id": 1131,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_се",
@@ -16422,7 +16422,7 @@
       "_key": "се",
       "_unknown": true,
       "id": 1132,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_ауда",
@@ -16437,7 +16437,7 @@
       "_key": "ауда",
       "_unknown": true,
       "id": 1133,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_ивкалмыкова",
@@ -16527,7 +16527,7 @@
       "_key": "наа",
       "_unknown": true,
       "id": 1139,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_наа",
@@ -16542,6 +16542,81 @@
       "_key": "наа",
       "_unknown": true,
       "id": 1140,
+      "has_schedule": false
+    },
+    {
+      "staff_slug": "_unknown_зачётт",
+      "full_name": "проф. Т.Д. Шуверова       - ЗАЧЁТ",
+      "abbreviated": "ЗАЧЁТ п.",
+      "last": "ЗАЧЁТ",
+      "first": "проф.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "зачётт",
+      "_unknown": true,
+      "id": 1141,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_зачётт",
+      "full_name": "проф. Т.Д. Шуверова  - ЗАЧЁТ",
+      "abbreviated": "ЗАЧЁТ п.",
+      "last": "ЗАЧЁТ",
+      "first": "проф.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "зачётт",
+      "_unknown": true,
+      "id": 1142,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_оашклярова",
+      "full_name": "проф. О.А. Шклярова",
+      "abbreviated": "Шклярова п.",
+      "last": "Шклярова",
+      "first": "проф.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "оашклярова",
+      "_unknown": true,
+      "id": 1143,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_оценкойк",
+      "full_name": "ст.преп. К.В. Филатова     -ЗАЧЁТ С ОЦЕНКОЙ",
+      "abbreviated": "ОЦЕНКОЙ с.",
+      "last": "ОЦЕНКОЙ",
+      "first": "ст.преп.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "оценкойк",
+      "_unknown": true,
+      "id": 1144,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_ви",
+      "full_name": "проф. И.Н. Грифцова  -дистанционно;     ( ЗАЧЁТ В",
+      "abbreviated": "В п.",
+      "last": "В",
+      "first": "проф.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "ви",
+      "_unknown": true,
+      "id": 1145,
       "has_schedule": true
     }
   ]
