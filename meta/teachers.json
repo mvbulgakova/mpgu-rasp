@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-14T18:09:47.126781+00:00",
-  "count": 1137,
+  "count": 1140,
   "teachers": [
     {
       "staff_slug": "bochkareva-alla-gennadevna",
@@ -15582,7 +15582,7 @@
       "_key": "аудв",
       "_unknown": true,
       "id": 1076,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_аудн",
@@ -15657,7 +15657,7 @@
       "_key": "аудв",
       "_unknown": true,
       "id": 1081,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_наустюжанина",
@@ -15777,7 +15777,7 @@
       "_key": "дистанционнон",
       "_unknown": true,
       "id": 1089,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_нвголовко",
@@ -15852,7 +15852,7 @@
       "_key": "адкалмыкова",
       "_unknown": true,
       "id": 1094,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_вюсоловьёв",
@@ -15897,7 +15897,7 @@
       "_key": "дистанционноа",
       "_unknown": true,
       "id": 1097,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_са",
@@ -16422,7 +16422,7 @@
       "_key": "се",
       "_unknown": true,
       "id": 1132,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_ауда",
@@ -16437,7 +16437,7 @@
       "_key": "ауда",
       "_unknown": true,
       "id": 1133,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_ивкалмыкова",
@@ -16452,7 +16452,7 @@
       "_key": "ивкалмыкова",
       "_unknown": true,
       "id": 1134,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_нал",
@@ -16467,7 +16467,7 @@
       "_key": "нал",
       "_unknown": true,
       "id": 1135,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_нал",
@@ -16482,7 +16482,7 @@
       "_key": "нал",
       "_unknown": true,
       "id": 1136,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_гроссил",
@@ -16497,6 +16497,51 @@
       "_key": "гроссил",
       "_unknown": true,
       "id": 1137,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_ауде",
+      "full_name": "доц. Е.А. Цветкова   АУД",
+      "abbreviated": "АУД д.",
+      "last": "АУД",
+      "first": "доц.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "ауде",
+      "_unknown": true,
+      "id": 1138,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_наа",
+      "full_name": "проф. А.М. Федоров    - переносится на   - переносится на",
+      "abbreviated": "на п.",
+      "last": "на",
+      "first": "проф.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "наа",
+      "_unknown": true,
+      "id": 1139,
+      "has_schedule": true
+    },
+    {
+      "staff_slug": "_unknown_наа",
+      "full_name": "проф. А.М. Федоров     - переносится на   - переносится на",
+      "abbreviated": "на п.",
+      "last": "на",
+      "first": "проф.",
+      "patronymic": "",
+      "position": "",
+      "institute_id": "",
+      "kafedra_name": "",
+      "_key": "наа",
+      "_unknown": true,
+      "id": 1140,
       "has_schedule": true
     }
   ]
