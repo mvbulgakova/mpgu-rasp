@@ -94,7 +94,7 @@
           "subject": "Лечебная физическая культура и массаж",
           "type": "practice",
           "teacher": "ст. преп. Глазкова А.С",
-          "room": null,
+          "room": "221",
           "subgroup": null,
           "notes": ""
         },
@@ -536,7 +536,7 @@
           "subject": "Лечебная физическая культура и массаж",
           "type": "practice",
           "teacher": "ст. преп. Глазкова А.С",
-          "room": null,
+          "room": "221",
           "subgroup": null,
           "notes": ""
         },
