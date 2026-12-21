@@ -15597,7 +15597,7 @@
       "_key": "д",
       "_unknown": true,
       "id": 1077,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_доциазаякина",
@@ -15612,7 +15612,7 @@
       "_key": "д",
       "_unknown": true,
       "id": 1078,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_доциазаякина",
@@ -15627,7 +15627,7 @@
       "_key": "д",
       "_unknown": true,
       "id": 1079,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_наустюжанина",
@@ -15807,7 +15807,7 @@
       "_key": "а",
       "_unknown": true,
       "id": 1091,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_лхзарипова",
@@ -16242,7 +16242,7 @@
       "_key": "н",
       "_unknown": true,
       "id": 1120,
-      "has_schedule": true
+      "has_schedule": false
     },
     {
       "staff_slug": "_unknown_санаумченко",
