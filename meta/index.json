@@ -74,8 +74,8 @@
       "short_name": "ИСГО",
       "campus": "КГФ",
       "campus_address": "пр-т Вернадского, 88",
-      "groups_count": 10,
-      "updated_at": "2026-12-17T20:56:34.793048+00:00",
+      "groups_count": 5,
+      "updated_at": "2026-12-22T12:24:02.780092+00:00",
       "status": "ok",
       "parser_used": "gsheets"
     },

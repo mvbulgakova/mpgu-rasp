@@ -3,46 +3,10 @@
   "institute_name": "Институт социально-гуманитарного образования",
   "short_name": "ИСГО",
   "academic_year": "2026-2027",
-  "updated_at": "2026-12-17T20:56:34.793048+00:00",
+  "updated_at": "2026-12-22T12:24:02.780092+00:00",
   "parser_used": "gsheets",
   "version": 1,
   "groups": [
-    {
-      "name": "ВОЭ34-ИВР2501",
-      "file": "ВОЭ34-ИВР2501",
-      "year": null,
-      "form": "part_time",
-      "degree": "bachelor",
-      "direction": null,
-      "profile": null
-    },
-    {
-      "name": "БОЭ63-ЮРД2501",
-      "file": "БОЭ63-ЮРД2501",
-      "year": null,
-      "form": "part_time",
-      "degree": "bachelor",
-      "direction": null,
-      "profile": null
-    },
-    {
-      "name": "БОЭ63-ЮРД2502",
-      "file": "БОЭ63-ЮРД2502",
-      "year": null,
-      "form": "part_time",
-      "degree": "bachelor",
-      "direction": null,
-      "profile": null
-    },
-    {
-      "name": "БОЭ63-ЮРД2503",
-      "file": "БОЭ63-ЮРД2503",
-      "year": null,
-      "form": "part_time",
-      "degree": "bachelor",
-      "direction": null,
-      "profile": null
-    },
     {
       "name": "БОЭ24-СУФ2501",
       "file": "БОЭ24-СУФ2501",
@@ -87,15 +51,6 @@
       "degree": "bachelor",
       "direction": null,
       "profile": null
-    },
-    {
-      "name": "ЗОЭ34-МВО2601",
-      "file": "ЗОЭ34-МВО2601",
-      "year": null,
-      "form": "part_time",
-      "degree": "bachelor",
-      "direction": "44.04.01 Педагогическое образование",
-      "profile": "Менеджмент в образовании"
     }
   ]
 }
