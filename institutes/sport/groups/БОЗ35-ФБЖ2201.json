@@ -118,7 +118,7 @@
           "subject": "Комплексная безопасность образовательной организации",
           "type": "lecture",
           "teacher": "проф. Газизулин Т.Г",
-          "room": null,
+          "room": "214",
           "subgroup": null,
           "notes": "ПЗ"
         },
@@ -140,7 +140,7 @@
           "subject": "Комплексная безопасность образовательной организации",
           "type": "lecture",
           "teacher": "проф. Газизулин Т.Г",
-          "room": null,
+          "room": "214",
           "subgroup": null,
           "notes": "ПЗ"
         },
@@ -173,7 +173,7 @@
           "subject": "Старцев А.М",
           "type": "other",
           "teacher": null,
-          "room": "216",
+          "room": "214",
           "subgroup": null,
           "notes": ""
         },
@@ -206,7 +206,7 @@
           "subject": "Старцев А.М",
           "type": "other",
           "teacher": null,
-          "room": "216",
+          "room": "214",
           "subgroup": null,
           "notes": ""
         },
@@ -560,7 +560,7 @@
           "subject": "Комплексная безопасность образовательной организации",
           "type": "lecture",
           "teacher": "проф. Газизулин Т.Г",
-          "room": null,
+          "room": "214",
           "subgroup": null,
           "notes": "ПЗ"
         },
@@ -582,7 +582,7 @@
           "subject": "Комплексная безопасность образовательной организации",
           "type": "lecture",
           "teacher": "проф. Газизулин Т.Г",
-          "room": null,
+          "room": "214",
           "subgroup": null,
           "notes": "ПЗ"
         },
@@ -615,7 +615,7 @@
           "subject": "Старцев А.М",
           "type": "other",
           "teacher": null,
-          "room": "216",
+          "room": "214",
           "subgroup": null,
           "notes": ""
         },
@@ -648,7 +648,7 @@
           "subject": "Старцев А.М",
           "type": "other",
           "teacher": null,
-          "room": "216",
+          "room": "214",
           "subgroup": null,
           "notes": ""
         },
