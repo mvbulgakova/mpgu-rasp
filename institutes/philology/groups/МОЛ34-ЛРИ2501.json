@@ -10,20 +10,9 @@
       "monday": [],
       "tuesday": [
         {
-          "slot": 4,
-          "time_start": "14:20",
-          "time_end": "15:50",
-          "subject": "Искусственный интеллект в образовании (до 13.10.26)",
-          "type": "other",
-          "teacher": "Доц. М.И.Ивкина",
-          "room": "446",
-          "subgroup": null,
-          "notes": ""
-        },
-        {
-          "slot": 5,
-          "time_start": "16:00",
-          "time_end": "17:30",
+          "slot": null,
+          "time_start": "11:50",
+          "time_end": "13:20",
           "subject": "Искусственный интеллект в образовании (до 13.10.26)",
           "type": "other",
           "teacher": "Доц. М.И.Ивкина",
@@ -35,30 +24,8 @@
       "wednesday": [
         {
           "slot": null,
-          "time_start": "08:30",
-          "time_end": "10:00",
-          "subject": "– 11:40",
-          "type": "other",
-          "teacher": null,
-          "room": null,
-          "subgroup": null,
-          "notes": ""
-        },
-        {
-          "slot": null,
-          "time_start": "08:30",
-          "time_end": "10:00",
-          "subject": "– 13:20",
-          "type": "other",
-          "teacher": null,
-          "room": null,
-          "subgroup": null,
-          "notes": ""
-        },
-        {
-          "slot": null,
-          "time_start": "14:00",
-          "time_end": "15:20",
+          "time_start": "11:50",
+          "time_end": "13:20",
           "subject": "Современные технологии онлайн обучения (до 28.10.26)",
           "type": "other",
           "teacher": "Доц. О.С.Борисова",
@@ -68,9 +35,20 @@
         },
         {
           "slot": null,
+          "time_start": "14:00",
+          "time_end": "15:20",
+          "subject": "Психолингвистика",
+          "type": "other",
+          "teacher": "Проф. Е.А.Хамраева",
+          "room": "423",
+          "subgroup": null,
+          "notes": ""
+        },
+        {
+          "slot": null,
           "time_start": "15:20",
           "time_end": "16:50",
-          "subject": "Психолингвистика",
+          "subject": "Нейролингводидактика. Теоретические основы (с 11.11. 26)",
           "type": "other",
           "teacher": "Проф. Е.А.Хамраева",
           "room": "423",
@@ -87,32 +65,9 @@
           "room": "423",
           "subgroup": null,
           "notes": ""
-        },
-        {
-          "slot": null,
-          "time_start": "18:40",
-          "time_end": "20:10",
-          "subject": "Нейролингводидактика. Теоретические основы (с 11.11. 26)",
-          "type": "other",
-          "teacher": "Проф. Е.А.Хамраева",
-          "room": "423",
-          "subgroup": null,
-          "notes": ""
         }
       ],
-      "thursday": [
-        {
-          "slot": null,
-          "time_start": "14:00",
-          "time_end": "15:20",
-          "subject": "Проектирование образовательной среды для взрослых-билингвов",
-          "type": "other",
-          "teacher": "Доц. Визгина Толлисс Е.В",
-          "room": "423",
-          "subgroup": null,
-          "notes": ""
-        }
-      ],
+      "thursday": [],
       "friday": [],
       "saturday": []
     },
@@ -120,20 +75,9 @@
       "monday": [],
       "tuesday": [
         {
-          "slot": 4,
-          "time_start": "14:20",
-          "time_end": "15:50",
-          "subject": "Искусственный интеллект в образовании (до 13.10.26)",
-          "type": "other",
-          "teacher": "Доц. М.И.Ивкина",
-          "room": "446",
-          "subgroup": null,
-          "notes": ""
-        },
-        {
-          "slot": 5,
-          "time_start": "16:00",
-          "time_end": "17:30",
+          "slot": null,
+          "time_start": "11:50",
+          "time_end": "13:20",
           "subject": "Искусственный интеллект в образовании (до 13.10.26)",
           "type": "other",
           "teacher": "Доц. М.И.Ивкина",
@@ -145,30 +89,8 @@
       "wednesday": [
         {
           "slot": null,
-          "time_start": "08:30",
-          "time_end": "10:00",
-          "subject": "– 11:40",
-          "type": "other",
-          "teacher": null,
-          "room": null,
-          "subgroup": null,
-          "notes": ""
-        },
-        {
-          "slot": null,
-          "time_start": "08:30",
-          "time_end": "10:00",
-          "subject": "– 13:20",
-          "type": "other",
-          "teacher": null,
-          "room": null,
-          "subgroup": null,
-          "notes": ""
-        },
-        {
-          "slot": null,
-          "time_start": "14:00",
-          "time_end": "15:20",
+          "time_start": "11:50",
+          "time_end": "13:20",
           "subject": "Современные технологии онлайн обучения (до 28.10.26)",
           "type": "other",
           "teacher": "Доц. О.С.Борисова",
@@ -178,9 +100,20 @@
         },
         {
           "slot": null,
+          "time_start": "14:00",
+          "time_end": "15:20",
+          "subject": "Психолингвистика",
+          "type": "other",
+          "teacher": "Проф. Е.А.Хамраева",
+          "room": "423",
+          "subgroup": null,
+          "notes": ""
+        },
+        {
+          "slot": null,
           "time_start": "15:20",
           "time_end": "16:50",
-          "subject": "Психолингвистика",
+          "subject": "Нейролингводидактика. Теоретические основы (с 11.11. 26)",
           "type": "other",
           "teacher": "Проф. Е.А.Хамраева",
           "room": "423",
@@ -197,32 +130,9 @@
           "room": "423",
           "subgroup": null,
           "notes": ""
-        },
-        {
-          "slot": null,
-          "time_start": "18:40",
-          "time_end": "20:10",
-          "subject": "Нейролингводидактика. Теоретические основы (с 11.11. 26)",
-          "type": "other",
-          "teacher": "Проф. Е.А.Хамраева",
-          "room": "423",
-          "subgroup": null,
-          "notes": ""
         }
       ],
-      "thursday": [
-        {
-          "slot": null,
-          "time_start": "14:00",
-          "time_end": "15:20",
-          "subject": "Проектирование образовательной среды для взрослых-билингвов",
-          "type": "other",
-          "teacher": "Доц. Визгина Толлисс Е.В",
-          "room": "423",
-          "subgroup": null,
-          "notes": ""
-        }
-      ],
+      "thursday": [],
       "friday": [],
       "saturday": []
     }
