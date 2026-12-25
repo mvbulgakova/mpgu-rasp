@@ -15822,7 +15822,7 @@
       "_key": "лхзарипова",
       "_unknown": true,
       "id": 1092,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_адкалмыкова",
@@ -16437,7 +16437,7 @@
       "_key": "фвшаройко",
       "_unknown": true,
       "id": 1133,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_чери",
@@ -16452,7 +16452,7 @@
       "_key": "чери",
       "_unknown": true,
       "id": 1134,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_фвшаройко",
@@ -16467,7 +16467,7 @@
       "_key": "ф",
       "_unknown": true,
       "id": 1135,
-      "has_schedule": false
+      "has_schedule": true
     },
     {
       "staff_slug": "_unknown_ивалексеенко",
